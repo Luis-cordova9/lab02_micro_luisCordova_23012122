@@ -1,6 +1,0 @@
-C:/micro labs/Blank_solution/tmp/ARMCM4/default/1/CMakeFiles/database.dir
-C:/micro labs/Blank_solution/tmp/ARMCM4/default/1/CMakeFiles/Lab2_luisCordova_23012122.Debug+ARMCM4.dir
-C:/micro labs/Blank_solution/tmp/ARMCM4/default/1/CMakeFiles/Group_Source_Files.dir
-C:/micro labs/Blank_solution/tmp/ARMCM4/default/1/CMakeFiles/ARM_Device_Startup_C_Startup_2_2_0.dir
-C:/micro labs/Blank_solution/tmp/ARMCM4/default/1/CMakeFiles/edit_cache.dir
-C:/micro labs/Blank_solution/tmp/ARMCM4/default/1/CMakeFiles/rebuild_cache.dir
