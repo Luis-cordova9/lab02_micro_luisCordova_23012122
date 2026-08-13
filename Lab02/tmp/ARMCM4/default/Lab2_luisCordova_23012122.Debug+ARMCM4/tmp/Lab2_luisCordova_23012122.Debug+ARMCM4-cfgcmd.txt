@@ -1,0 +1,1 @@
+cmd='C:/Users/luisg/.vcpkg/artifacts/2139c4c6/tools.kitware.cmake/4.3.3/bin/cmake.exe;-G;Ninja;-S;<SOURCE_DIR>;-B;<BINARY_DIR>;-DSOLUTION_ROOT=C:/micro labs/Blank_solution;-DCMSIS_PACK_ROOT=C:/Users/luisg/AppData/Local/Arm/Packs;-DCMSIS_COMPILER_ROOT=C:/Users/luisg/.vscode/extensions/arm.cmsis-csolution-1.70.0-win32-x64/tools/cmsis-toolbox/etc'

@@ -1,0 +1,8 @@
+C:/micro labs/Blank_solution/tmp/ARMCM4/default/CMakeFiles/database.dir
+C:/micro labs/Blank_solution/tmp/ARMCM4/default/CMakeFiles/Lab2_luisCordova_23012122.Debug+ARMCM4.dir
+C:/micro labs/Blank_solution/tmp/ARMCM4/default/CMakeFiles/Lab2_luisCordova_23012122.Debug+ARMCM4-build.dir
+C:/micro labs/Blank_solution/tmp/ARMCM4/default/CMakeFiles/Lab2_luisCordova_23012122.Debug+ARMCM4-configure.dir
+C:/micro labs/Blank_solution/tmp/ARMCM4/default/CMakeFiles/Lab2_luisCordova_23012122.Debug+ARMCM4-executes.dir
+C:/micro labs/Blank_solution/tmp/ARMCM4/default/CMakeFiles/Lab2_luisCordova_23012122.Debug+ARMCM4-database.dir
+C:/micro labs/Blank_solution/tmp/ARMCM4/default/CMakeFiles/edit_cache.dir
+C:/micro labs/Blank_solution/tmp/ARMCM4/default/CMakeFiles/rebuild_cache.dir

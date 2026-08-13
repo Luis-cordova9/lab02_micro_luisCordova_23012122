@@ -1,0 +1,12 @@
+# Target labels
+ Lab2_luisCordova_23012122.Debug+ARMCM4
+# Source files and their labels
+C:/micro labs/Blank_solution/tmp/ARMCM4/default/CMakeFiles/Lab2_luisCordova_23012122.Debug+ARMCM4-executes
+C:/micro labs/Blank_solution/tmp/ARMCM4/default/CMakeFiles/Lab2_luisCordova_23012122.Debug+ARMCM4-executes.rule
+C:/micro labs/Blank_solution/tmp/ARMCM4/default/Lab2_luisCordova_23012122.Debug+ARMCM4/src/Lab2_luisCordova_23012122.Debug+ARMCM4-stamp/Lab2_luisCordova_23012122.Debug+ARMCM4-executes.rule
+C:/micro labs/Blank_solution/tmp/ARMCM4/default/Lab2_luisCordova_23012122.Debug+ARMCM4/src/Lab2_luisCordova_23012122.Debug+ARMCM4-stamp/Lab2_luisCordova_23012122.Debug+ARMCM4-build.rule
+C:/micro labs/Blank_solution/tmp/ARMCM4/default/Lab2_luisCordova_23012122.Debug+ARMCM4/src/Lab2_luisCordova_23012122.Debug+ARMCM4-stamp/Lab2_luisCordova_23012122.Debug+ARMCM4-configure.rule
+C:/micro labs/Blank_solution/tmp/ARMCM4/default/Lab2_luisCordova_23012122.Debug+ARMCM4/src/Lab2_luisCordova_23012122.Debug+ARMCM4-stamp/Lab2_luisCordova_23012122.Debug+ARMCM4-patch.rule
+C:/micro labs/Blank_solution/tmp/ARMCM4/default/Lab2_luisCordova_23012122.Debug+ARMCM4/src/Lab2_luisCordova_23012122.Debug+ARMCM4-stamp/Lab2_luisCordova_23012122.Debug+ARMCM4-update.rule
+C:/micro labs/Blank_solution/tmp/ARMCM4/default/Lab2_luisCordova_23012122.Debug+ARMCM4/src/Lab2_luisCordova_23012122.Debug+ARMCM4-stamp/Lab2_luisCordova_23012122.Debug+ARMCM4-download.rule
+C:/micro labs/Blank_solution/tmp/ARMCM4/default/Lab2_luisCordova_23012122.Debug+ARMCM4/src/Lab2_luisCordova_23012122.Debug+ARMCM4-stamp/Lab2_luisCordova_23012122.Debug+ARMCM4-mkdir.rule
